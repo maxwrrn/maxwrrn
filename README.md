@@ -7,7 +7,7 @@ I work on SAP Digital Manufacturing, the software that guides operators through 
 ### Projects
 
 - **[POD Selection Checker](https://github.com/maxwrrn/pod-selection-checker)**: a free widget for people who build SAP Digital Manufacturing screens. It warns you when the selections don't match, and logs every change. [Try the demo](https://maxwrrn.github.io/pod-selection-checker/).
-- **[Schematica](https://github.com/maxwrrn/Schematica)**: an AI website audit tool for marketing agencies, built with Next.js, FastAPI and Playwright.
+- **[Schematica](https://github.com/maxwrrn/Schematica)** (no longer live): an AI website audit tool for marketing agencies, built with Next.js, FastAPI and Playwright.
 
 ### What I work with
 
